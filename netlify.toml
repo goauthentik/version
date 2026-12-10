@@ -1,0 +1,5 @@
+# Public, static version data: let any site (e.g. the docs upgrade page) fetch it.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
