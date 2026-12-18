@@ -1,1 +1,1 @@
-{"$schema": "https://version.goauthentik.io/schema.json", "stable": {"version": "2026.11.0", "changelog": "See https://docs.goauthentik.io/releases/2026.11", "changelog_url": "https://docs.goauthentik.io/releases/2026.11", "reason": "feature"}}
+{"$schema": "https://version.goauthentik.io/schema.json", "stable": {"version": "2026.11.1", "changelog": "See https://docs.goauthentik.io/releases/2026.11#fixed-in-2026111", "changelog_url": "https://docs.goauthentik.io/releases/2026.11#fixed-in-2026111", "reason": "bugfix"}}
